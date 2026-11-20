@@ -11,13 +11,6 @@ sharingLinks = false
 
 ### Professional Experience
 
-- **Project Associate** · _Oct 2023 – Oct 2024_\
-  Programming Languages, Architecture, and Compilers Lab, IIT Madras, Chennai, India
-  - Research on dynamic graphs: extending the StarPlat graph DSL to generate
-    parallel algorithms across architectures using MPI.
-  - Optimisation techniques for multi-granularity locking in hierarchical
-    systems.
-
 - **Software Development Engineer II, AWS Supply Chain Infra** · _May 2022 – Jun 2023_\
   Amazon Web Services, Seattle, WA, USA → Vancouver, BC, Canada
   - Built resilient, scalable infrastructure to ingest and process large

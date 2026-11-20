@@ -15,10 +15,7 @@ research is on composable concurrent data structures, advised by
 [Prof. KC Sivaramakrishnan](https://kcsrk.info/) and
 [Prof. Kartik Nagar](https://kartiknagar.github.io/).
 
-Before the PhD I was a Project Associate at the Programming Languages,
-Architecture, and Compilers Lab at IIT Madras. I worked on StarPlat, a graph
-DSL that compiles to parallel code, and on multi-granularity locking. Before
-that I spent several years as a software engineer at **IBM**, **MathWorks**
+Before the PhD I spent several years as a software engineer at **IBM**, **MathWorks**
 and **AWS**. Those years left me with every question someone without a
 verification background asks, *isn't this what tests are for?*, and
 eventually with the answers. See [Work Experience](/experience/).
