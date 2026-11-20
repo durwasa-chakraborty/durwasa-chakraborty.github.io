@@ -11,7 +11,7 @@ sharingLinks = false
 
 ### Education
 
-- **Ph.D. in Programming Languages and Formal Verification** · _2024 – present_\
+- **Ph.D. in Programming Languages and Formal Verification** · _2025 – present_\
   Indian Institute of Technology Madras, Chennai, India\
   _Research area:_ Composable Concurrent Data Structures\
   _Advisors:_ [Prof. KC Sivaramakrishnan](https://kcsrk.info/), [Prof. Kartik Nagar](https://kartiknagar.github.io/)
