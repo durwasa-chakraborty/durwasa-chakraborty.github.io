@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" role="img" aria-labelledby="ttl desc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif">
+  <title id="ttl">Shredding a flat JSON document into a table</title>
+  <desc id="desc">A JSON object with keys user 42, button "checkout" and ms 380 is shredded into a table named events with three columns, user, button and ms, one per key. The document becomes the first row; a faded second row (43, "pay", 112) shows the next document.</desc>
+  <style>
+    .ink    { fill: #1f2328; }
+    .muted  { fill: #57606a; }
+    .card   { fill: #f6f8fa; stroke: #d0d7de; }
+    .bg     { fill: #ffffff; }
+    .rule   { stroke: #d0d7de; }
+    .inkst  { stroke: #1f2328; }
+    .mutedst{ stroke: #57606a; }
+
+    .red    { fill: #cf222e; }  .redst    { stroke: #cf222e; }
+    .green  { fill: #1a7f37; }  .greenst  { stroke: #1a7f37; }
+    .blue   { fill: #0969da; }  .bluest   { stroke: #0969da; }
+    .yellow { fill: #9a6700; }  .yellowst { stroke: #9a6700; }
+    .purple { fill: #8250df; }  .purplest { stroke: #8250df; }
+
+    .redbg    { fill: #ffebe9; stroke: #cf222e; }
+    .greenbg  { fill: #ddf4e4; stroke: #1a7f37; }
+    .bluebg   { fill: #ddf4ff; stroke: #0969da; }
+    .yellowbg { fill: #fff8c5; stroke: #9a6700; }
+    .purplebg { fill: #fbefff; stroke: #8250df; }
+    .greybg   { fill: #eaeef2; stroke: #8c959f; }
+
+    @media (prefers-color-scheme: dark) {
+      .ink    { fill: #e6edf3; }
+      .muted  { fill: #8b949e; }
+      .card   { fill: #161b22; stroke: #30363d; }
+      .bg     { fill: #0d1117; }
+      .rule   { stroke: #30363d; }
+      .inkst  { stroke: #e6edf3; }
+      .mutedst{ stroke: #8b949e; }
+
+      .red    { fill: #f85149; }  .redst    { stroke: #f85149; }
+      .green  { fill: #3fb950; }  .greenst  { stroke: #3fb950; }
+      .blue   { fill: #58a6ff; }  .bluest   { stroke: #58a6ff; }
+      .yellow { fill: #d29922; }  .yellowst { stroke: #d29922; }
+      .purple { fill: #a371f7; }  .purplest { stroke: #a371f7; }
+
+      .redbg    { fill: #2d1112; stroke: #f85149; }
+      .greenbg  { fill: #12261b; stroke: #3fb950; }
+      .bluebg   { fill: #0d2b4e; stroke: #58a6ff; }
+      .yellowbg { fill: #2e2a10; stroke: #d29922; }
+      .purplebg { fill: #21173a; stroke: #a371f7; }
+      .greybg   { fill: #21262d; stroke: #6e7681; }
+    }
+
+    text  { font-size: 15px; }
+    .h    { font-size: 17px; font-weight: 700; }
+    .sm   { font-size: 12.5px; }
+    .xs   { font-size: 11px; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .b    { font-weight: 700; }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="muted"/></marker>
+    <marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="green"/></marker>
+    <marker id="arry" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="yellow"/></marker>
+  </defs>
+  <rect width="900" height="260" class="bg"/>
+  <text x="40" y="34" class="h ink">Shredding a flat document</text>
+  <text x="40" y="56" class="sm muted">Every key becomes a column. Every document becomes a row.</text>
+  <rect x="40" y="96" width="330" height="144" rx="10" class="card"/>
+  <text x="60" y="126" class="sm mono" xml:space="preserve"><tspan class="muted">{</tspan></text>
+  <text x="60" y="150" class="sm mono" xml:space="preserve"><tspan class="blue">  "user"</tspan><tspan class="ink">:    42,</tspan></text>
+  <text x="60" y="174" class="sm mono" xml:space="preserve"><tspan class="purple">  "button"</tspan><tspan class="ink">:  "checkout",</tspan></text>
+  <text x="60" y="198" class="sm mono" xml:space="preserve"><tspan class="yellow">  "ms"</tspan><tspan class="ink">:      380</tspan></text>
+  <text x="60" y="222" class="sm mono" xml:space="preserve"><tspan class="muted">}</tspan></text>
+  <path d="M 392 170 L 472 170" class="mutedst" stroke-width="1.6" fill="none" marker-end="url(#arr)"/>
+  <text x="432.0" y="160" text-anchor="middle" class="xs muted b">shred</text>
+  <text x="490" y="90" class="xs muted b">events</text>
+  <rect x="490" y="98" width="110" height="34" rx="4" class="bluebg"/>
+  <text x="545.0" y="119.5" text-anchor="middle" class="xs mono b blue">user</text>
+  <rect x="600" y="98" width="130" height="34" rx="4" class="purplebg"/>
+  <text x="665.0" y="119.5" text-anchor="middle" class="xs mono b purple">button</text>
+  <rect x="730" y="98" width="90" height="34" rx="4" class="yellowbg"/>
+  <text x="775.0" y="119.5" text-anchor="middle" class="xs mono b yellow">ms</text>
+  <g><rect x="490" y="132" width="110" height="34" rx="4" class="card"/>
+  <text x="545.0" y="153.5" text-anchor="middle" class="sm mono ink">42</text></g>
+  <g><rect x="600" y="132" width="130" height="34" rx="4" class="card"/>
+  <text x="665.0" y="153.5" text-anchor="middle" class="sm mono ink">"checkout"</text></g>
+  <g><rect x="730" y="132" width="90" height="34" rx="4" class="card"/>
+  <text x="775.0" y="153.5" text-anchor="middle" class="sm mono ink">380</text></g>
+  <g opacity="0.45"><rect x="490" y="166" width="110" height="34" rx="4" class="card"/>
+  <text x="545.0" y="187.5" text-anchor="middle" class="sm mono ink">43</text></g>
+  <g opacity="0.45"><rect x="600" y="166" width="130" height="34" rx="4" class="card"/>
+  <text x="665.0" y="187.5" text-anchor="middle" class="sm mono ink">"pay"</text></g>
+  <g opacity="0.45"><rect x="730" y="166" width="90" height="34" rx="4" class="card"/>
+  <text x="775.0" y="187.5" text-anchor="middle" class="sm mono ink">112</text></g>
+  <text x="490" y="228" class="xs muted">the next document is just the next row</text>
+</svg>

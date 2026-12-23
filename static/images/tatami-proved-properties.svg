@@ -1,0 +1,184 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 804" role="img" aria-labelledby="ttl desc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif">
+  <title id="ttl">The five properties tatami proves</title>
+  <desc id="desc">Five panels. 1, Well-formed (generator): the emitted interface is legal OCaml, shown as valid accessors for user, ms and device, while a duplicated user accessor and an accessor pointing at a non-existent Ghost table are struck out. 2, Canonical (inference): documents in either order, doc 1 then doc 2 or doc 2 then doc 1, give one identical schema. 3, Structure preserved (generator): the document tree, a root object with a nested device object, and the interface graph, a Root module linked to a Device module by Device.id, are the same graph. 4, Principal (inference): a Hasse diagram of the type lattice. Unknown sits at the bottom; above it int, uuid and bool; int sits under float and under int option, both of which sit under float option; uuid sits under string; there is no top. For the values 42 and 43, int is circled as the tightest fit, the types above it (float, int option, float option) are marked as fitting but looser, and uuid, string, bool and unknown do not fit. 5, Nullability is exact (inference): user appears in 2 of 2 documents and is int; ms appears in 1 of 2 and is int option.</desc>
+  <style>
+    .ink    { fill: #1f2328; }
+    .muted  { fill: #57606a; }
+    .card   { fill: #f6f8fa; stroke: #d0d7de; }
+    .bg     { fill: #ffffff; }
+    .rule   { stroke: #d0d7de; }
+    .inkst  { stroke: #1f2328; }
+    .mutedst{ stroke: #57606a; }
+
+    .red    { fill: #cf222e; }  .redst    { stroke: #cf222e; }
+    .green  { fill: #1a7f37; }  .greenst  { stroke: #1a7f37; }
+    .blue   { fill: #0969da; }  .bluest   { stroke: #0969da; }
+    .yellow { fill: #9a6700; }  .yellowst { stroke: #9a6700; }
+    .purple { fill: #8250df; }  .purplest { stroke: #8250df; }
+
+    .redbg    { fill: #ffebe9; stroke: #cf222e; }
+    .greenbg  { fill: #ddf4e4; stroke: #1a7f37; }
+    .bluebg   { fill: #ddf4ff; stroke: #0969da; }
+    .yellowbg { fill: #fff8c5; stroke: #9a6700; }
+    .purplebg { fill: #fbefff; stroke: #8250df; }
+    .greybg   { fill: #eaeef2; stroke: #8c959f; }
+
+    @media (prefers-color-scheme: dark) {
+      .ink    { fill: #e6edf3; }
+      .muted  { fill: #8b949e; }
+      .card   { fill: #161b22; stroke: #30363d; }
+      .bg     { fill: #0d1117; }
+      .rule   { stroke: #30363d; }
+      .inkst  { stroke: #e6edf3; }
+      .mutedst{ stroke: #8b949e; }
+
+      .red    { fill: #f85149; }  .redst    { stroke: #f85149; }
+      .green  { fill: #3fb950; }  .greenst  { stroke: #3fb950; }
+      .blue   { fill: #58a6ff; }  .bluest   { stroke: #58a6ff; }
+      .yellow { fill: #d29922; }  .yellowst { stroke: #d29922; }
+      .purple { fill: #a371f7; }  .purplest { stroke: #a371f7; }
+
+      .redbg    { fill: #2d1112; stroke: #f85149; }
+      .greenbg  { fill: #12261b; stroke: #3fb950; }
+      .bluebg   { fill: #0d2b4e; stroke: #58a6ff; }
+      .yellowbg { fill: #2e2a10; stroke: #d29922; }
+      .purplebg { fill: #21173a; stroke: #a371f7; }
+      .greybg   { fill: #21262d; stroke: #6e7681; }
+    }
+
+    text  { font-size: 15px; }
+    .h    { font-size: 17px; font-weight: 700; }
+    .sm   { font-size: 12.5px; }
+    .xs   { font-size: 11px; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .b    { font-weight: 700; }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="muted"/></marker>
+    <marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="green"/></marker>
+    <marker id="arry" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="yellow"/></marker>
+  </defs>
+  <rect width="900" height="804" class="bg"/>
+  <text x="40" y="34" class="h ink">What the proofs pin down</text>
+  <text x="40" y="56" class="sm muted">Two promises about the generator (schema to .mli), three about inference (JSON to schema).</text>
+  <rect x="28" y="84" width="844" height="112" rx="10" class="card"/>
+  <circle cx="58" cy="114" r="13" class="bluebg"/>
+  <text x="58" y="119" text-anchor="middle" class="sm b blue">1</text>
+  <text x="82" y="120" class="h ink">Well-formed</text>
+  <text x="82" y="140" class="xs b blue">generator</text>
+  <text x="48" y="164" class="sm muted">Every file it writes is legal OCaml: no name twice,</text>
+  <text x="48" y="181" class="sm muted">no type that points at a table nobody made.</text>
+  <rect x="450" y="98" width="210" height="84" rx="6" class="greenbg" opacity="0.8"/>
+  <text x="462" y="116" class="xs b green">✓ what it emits</text>
+  <text x="462" y="134" class="xs mono ink">val user : t -> int</text>
+  <text x="462" y="150" class="xs mono ink">val ms : t -> int option</text>
+  <text x="462" y="166" class="xs mono ink">val device : t -> Device.id</text>
+  <rect x="676" y="98" width="184" height="84" rx="6" class="redbg" opacity="0.8"/>
+  <text x="688" y="116" class="xs b red">✗ what it never emits</text>
+  <text x="688" y="134" class="xs mono muted">val user : t -> int</text>
+  <text x="688" y="150" class="xs mono muted">val user : t -> int</text>
+  <path d="M 686 146 L 813.4 146" class="redst" stroke-width="1.4"/>
+  <text x="688" y="166" class="xs mono muted">val g : t -> Ghost.id</text>
+  <path d="M 686 162 L 826.6 162" class="redst" stroke-width="1.4"/>
+  <rect x="28" y="208" width="844" height="112" rx="10" class="card"/>
+  <circle cx="58" cy="238" r="13" class="purplebg"/>
+  <text x="58" y="243" text-anchor="middle" class="sm b purple">2</text>
+  <text x="82" y="244" class="h ink">Canonical</text>
+  <text x="82" y="264" class="xs b purple">inference</text>
+  <text x="48" y="288" class="sm muted">Same documents, same schema, byte for byte.</text>
+  <text x="48" y="305" class="sm muted">Shuffle the input and the contract does not budge.</text>
+  <rect x="450" y="230" width="64" height="28" rx="4" class="card"/>
+  <text x="482.0" y="248.5" text-anchor="middle" class="xs mono ink">doc 1</text>
+  <rect x="450" y="266" width="64" height="28" rx="4" class="card"/>
+  <text x="482.0" y="284.5" text-anchor="middle" class="xs mono ink">doc 2</text>
+  <rect x="548" y="230" width="64" height="28" rx="4" class="card"/>
+  <text x="580.0" y="248.5" text-anchor="middle" class="xs mono ink">doc 2</text>
+  <rect x="548" y="266" width="64" height="28" rx="4" class="card"/>
+  <text x="580.0" y="284.5" text-anchor="middle" class="xs mono ink">doc 1</text>
+  <text x="531" y="268" text-anchor="middle" class="xs muted">or</text>
+  <path d="M 622 264 L 690 264" class="mutedst" stroke-width="1.5" fill="none" marker-end="url(#arr)"/>
+  <rect x="698" y="238" width="162" height="52" rx="4" class="greenbg"/>
+  <text x="779.0" y="268.5" text-anchor="middle" class="xs mono ink"></text>
+  <text x="779" y="260" text-anchor="middle" class="sm b green">one schema</text>
+  <text x="779" y="278" text-anchor="middle" class="xs muted">same output every run</text>
+  <rect x="28" y="332" width="844" height="112" rx="10" class="card"/>
+  <circle cx="58" cy="362" r="13" class="bluebg"/>
+  <text x="58" y="367" text-anchor="middle" class="sm b blue">3</text>
+  <text x="82" y="368" class="h ink">Structure preserved</text>
+  <text x="82" y="388" class="xs b blue">generator</text>
+  <text x="48" y="412" class="sm muted">The nesting in the JSON and the links between modules</text>
+  <text x="48" y="429" class="sm muted">are the same graph: no table lost, none invented.</text>
+  <text x="500" y="350" text-anchor="middle" class="xs muted">the documents</text>
+  <rect x="455" y="358" width="90" height="26" rx="4" class="card"/>
+  <text x="500.0" y="375.5" text-anchor="middle" class="xs mono ink">{ … }</text>
+  <rect x="455" y="406" width="90" height="26" rx="4" class="card"/>
+  <text x="500.0" y="423.5" text-anchor="middle" class="xs mono ink">"device"</text>
+  <path d="M 500 384 L 500 404" class="mutedst" stroke-width="1.5"/>
+  <text x="640" y="400" text-anchor="middle" class="xs b green">same graph</text>
+  <path d="M 590 388 L 690 388" class="greenst" stroke-width="1.5" stroke-dasharray="4 3" fill="none" marker-end="url(#arrg)" marker-start="url(#arrg)"/>
+  <text x="780" y="350" text-anchor="middle" class="xs muted">the interface</text>
+  <rect x="735" y="358" width="90" height="26" rx="4" class="bluebg"/>
+  <text x="780.0" y="375.5" text-anchor="middle" class="xs mono b ink">Root</text>
+  <rect x="735" y="406" width="90" height="26" rx="4" class="bluebg"/>
+  <text x="780.0" y="423.5" text-anchor="middle" class="xs mono b ink">Device</text>
+  <path d="M 780 384 L 780 404" class="bluest" stroke-width="1.5"/>
+  <text x="788" y="398" class="xs mono blue">Device.id</text>
+  <rect x="28" y="456" width="844" height="206" rx="10" class="card"/>
+  <circle cx="58" cy="486" r="13" class="purplebg"/>
+  <text x="58" y="491" text-anchor="middle" class="sm b purple">4</text>
+  <text x="82" y="492" class="h ink">Principal</text>
+  <text x="82" y="512" class="xs b purple">inference</text>
+  <text x="48" y="536" class="sm muted">Types form a lattice: going up only ever loosens.</text>
+  <text x="48" y="553" class="sm muted">The values seen pin down a node; everything above it</text>
+  <text x="48" y="570" class="sm muted">also fits, but the least one is the answer.</text>
+  <text x="48" y="587" class="sm muted">No top: int and string have no common type, and</text>
+  <text x="48" y="604" class="sm muted">tatami refuses rather than guess.</text>
+  <path d="M 600 626.0 L 510 606.0" class="mutedst" stroke-width="1.4" opacity="0.45"/>
+  <path d="M 600 626.0 L 690 606.0" class="mutedst" stroke-width="1.4" opacity="0.45"/>
+  <path d="M 600 626.0 L 810 606.0" class="mutedst" stroke-width="1.4" opacity="0.45"/>
+  <path d="M 510 582.0 L 445 562.0" class="yellowst" stroke-width="1.4" opacity="0.9"/>
+  <path d="M 510 582.0 L 575 562.0" class="yellowst" stroke-width="1.4" opacity="0.9"/>
+  <path d="M 445 538.0 L 510 518.0" class="yellowst" stroke-width="1.4" opacity="0.9"/>
+  <path d="M 575 538.0 L 510 518.0" class="yellowst" stroke-width="1.4" opacity="0.9"/>
+  <path d="M 690 582.0 L 690 562.0" class="mutedst" stroke-width="1.4" opacity="0.45"/>
+  <g opacity="0.55"><rect x="554.0" y="626.0" width="92" height="24" rx="4" class="card"/>
+  <text x="600.0" y="642.5" text-anchor="middle" class="xs mono muted">⊥ unknown</text></g>
+  <g opacity="1"><rect x="464.0" y="582.0" width="92" height="24" rx="4" class="greenbg"/>
+  <text x="510.0" y="598.5" text-anchor="middle" class="xs mono b ink">int</text></g>
+  <g opacity="0.55"><rect x="644.0" y="582.0" width="92" height="24" rx="4" class="card"/>
+  <text x="690.0" y="598.5" text-anchor="middle" class="xs mono muted">uuid</text></g>
+  <g opacity="0.55"><rect x="764.0" y="582.0" width="92" height="24" rx="4" class="card"/>
+  <text x="810.0" y="598.5" text-anchor="middle" class="xs mono muted">bool</text></g>
+  <g opacity="0.85"><rect x="399.0" y="538.0" width="92" height="24" rx="4" class="yellowbg"/>
+  <text x="445.0" y="554.5" text-anchor="middle" class="xs mono ink">float</text></g>
+  <g opacity="0.85"><rect x="529.0" y="538.0" width="92" height="24" rx="4" class="yellowbg"/>
+  <text x="575.0" y="554.5" text-anchor="middle" class="xs mono ink">int option</text></g>
+  <g opacity="0.55"><rect x="644.0" y="538.0" width="92" height="24" rx="4" class="card"/>
+  <text x="690.0" y="554.5" text-anchor="middle" class="xs mono muted">string</text></g>
+  <g opacity="0.85"><rect x="464.0" y="494.0" width="92" height="24" rx="4" class="yellowbg"/>
+  <text x="510.0" y="510.5" text-anchor="middle" class="xs mono ink">float option</text></g>
+  <rect x="460.0" y="578.0" width="100" height="32" rx="7" fill="none" class="greenst" stroke-width="2"/>
+  <text x="748" y="490" class="xs b ink">values seen: 42, 43</text>
+  <rect x="748" y="508" width="14" height="12" rx="3" class="greenbg"/>
+  <text x="770" y="518" class="xs muted">the tightest fit</text>
+  <rect x="748" y="528" width="14" height="12" rx="3" class="yellowbg"/>
+  <text x="770" y="538" class="xs muted">fits, but looser</text>
+  <rect x="748" y="548" width="14" height="12" rx="3" class="card"/>
+  <text x="770" y="558" class="xs muted">does not fit</text>
+  <rect x="28" y="674" width="844" height="112" rx="10" class="card"/>
+  <circle cx="58" cy="704" r="13" class="purplebg"/>
+  <text x="58" y="709" text-anchor="middle" class="sm b purple">5</text>
+  <text x="82" y="710" class="h ink">Nullability is exact</text>
+  <text x="82" y="730" class="xs b purple">inference</text>
+  <text x="48" y="754" class="sm muted">A field is an option exactly when some document left it</text>
+  <text x="48" y="771" class="sm muted">out or set it to null. Never missing, never gratuitous.</text>
+  <rect x="450" y="696" width="170" height="28" rx="4" class="card"/>
+  <text x="535.0" y="714.5" text-anchor="middle" class="xs mono ink">{ user: 42, ms: 380 }</text>
+  <rect x="450" y="736" width="170" height="28" rx="4" class="card"/>
+  <text x="535.0" y="754.5" text-anchor="middle" class="xs mono ink">{ user: 43 }</text>
+  <path d="M 632 730 L 676 730" class="mutedst" stroke-width="1.5" fill="none" marker-end="url(#arr)"/>
+  <text x="686" y="714" class="sm mono b ink">user : int</text>
+  <text x="686" y="730" class="xs muted">in 2 of 2 documents</text>
+  <text x="686" y="754" class="sm mono b yellow">ms : int option</text>
+  <text x="686" y="770" class="xs muted">in 1 of 2 documents</text>
+</svg>
