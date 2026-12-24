@@ -21,6 +21,10 @@ So with a Tamilian, a Gujarati, a Bengali speaking guy from Madhya Pradesh and a
 
 The code lives at {{< mention "anachronisticmonk/tatami" "https://github.com/anachronisticmonk/tatami" >}}.
 
+> **A note on AI assistance.** This post is written by me. I used AI assistance
+> for grammar, and every SVG figure was generated with Claude (Opus 5.5). Any
+> wit that lands is mine; any that doesn't, well ... unfortunately that is also mine.
+
 ## What is the idea?
 
 For the initiated: the starting point is JSON shredding, an idea that has been around for a while. In true hackathon spirit we picked it up anyway, because the shredding was never the interesting part; what you could build around it was. So we stitched a few things together: inference that reads a schema off the documents, OCaml interfaces generated from that schema, a columnar layout chosen by those types, and Lean proofs that keep every one of those steps honest.
