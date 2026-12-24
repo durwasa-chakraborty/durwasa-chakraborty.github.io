@@ -6,6 +6,7 @@ author = 'durwasa'
 math = true
 comments = true
 tags = ['programming', 'formal-methods', 'semantics', 'fpl']
+summary = "The most common review of my last post was \"I read it, but I didn't understand the technical part.\" So this time, a more accessible look at declarative semantics, and how it differs from operational semantics."
 +++
 
 ![Two people seen from behind on a metal bench at the rim of the Grand Canyon, the layered canyon walls fading into haze, in black and white.](/images/couple-at-grand-canyon.jpg "Carved By Time; Shared by two")

@@ -6,6 +6,7 @@ author = 'durwasa'
 math = true
 comments = true
 tags = ['programming', 'ocaml', 'lean', 'formal-methods', 'databases', 'hackathon', 'fpl']
+summary = "Team soundnessAndSambar's IICT hackathon entry. Tatami takes schemaless JSON, infers a schema from the documents, generates OCaml interfaces from it, picks a columnar layout from those types, and keeps every step honest with Lean proofs."
 +++
 
 
